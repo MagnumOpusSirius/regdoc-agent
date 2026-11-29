@@ -2,7 +2,9 @@
 
 An LLM agent for a regulatory-document platform. Medical writers and admins use plain English to manage info models, business object (BO) properties, content libraries, documents, audit settings and integration connectors.
 
-The project is small on purpose. Each layer of a production agent sits in its own file, so you can read how it works:
+The project is small on purpose. Each layer of a production agent sits in its own file, so you can read how it works.
+
+**New to agents?** Read the full walkthrough in [docs/GUIDE.md](docs/GUIDE.md), or as a [PDF](docs/RegDoc_Agent_Guide.pdf). It traces one request end to end, explains each layer in depth, and ends with debugging tips, interview questions and exercises.
 
 ```
                  ┌──────────────────────────────────────────────┐

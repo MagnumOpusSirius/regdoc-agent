@@ -6,7 +6,7 @@ requires-python = ">=3.10"
 dependencies = ["anthropic>=2.14", "mcp>=2.3"]
 
 [project.optional-dependencies]
-dev = ["pytest>=9"]
+dev = ["pytest>=9", "markdown>=3.5"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
